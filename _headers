@@ -1,0 +1,12 @@
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/data/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/tex/*
+  Cache-Control: public, max-age=604800
+/veh/*
+  Cache-Control: public, max-age=604800
+/voz/*
+  Cache-Control: public, max-age=604800
+/*
+  X-Content-Type-Options: nosniff
